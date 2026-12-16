@@ -7,41 +7,56 @@
 <meta name="description" content="Kit do Anfitrião 5 Estrelas: 500+ templates prontos no Canva para anfitriões de Airbnb e aluguel por temporada. Manual do hóspede, 62 placas, checklists, kit de redes sociais e planilha de lucros. R$ 27, Pix e cartão, garantia de 15 dias.">
 <title>Kit do Anfitrião 5 Estrelas — 500+ Templates Prontos no Canva</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23C2785C'/%3E%3Cpath d='M50 20l9.2 18.6L80 41.6l-15 14.6 3.5 20.4L50 67l-18.5 9.6L35 56.2 20 41.6l20.8-3z' fill='%23fff'/%3E%3C/svg%3E">
+<script>document.documentElement.className+=' js';</script>
 <style>
-:root{
-  --fundo:#FAF8F5; --tinta:#1A1A1A; --suave:#6B6259; --terra:#C2785C; --terra-esc:#A85F42;
-  --bege:#F6E8DE; --bege2:#F3E2D8; --linha:#EDE4D9; --branco:#fff; --ouro:#F2B705;
-}
+:root{--fundo:#FAF8F5;--tinta:#1A1A1A;--suave:#6B6259;--terra:#C2785C;--terra-esc:#A85F42;--bege:#F6E8DE;--bege2:#F3E2D8;--linha:#EDE4D9;--branco:#fff;--ouro:#F2B705}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--fundo);color:var(--tinta);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 .wrap{max-width:680px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.18;color:var(--tinta)}
-h2{font-size:clamp(28px,7vw,40px);text-align:center}
-.sub{color:var(--suave);font-size:17px;text-align:center;max-width:560px;margin:14px auto 0}
-section{padding:56px 0}
+.wide{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.18}
+h2{font-size:clamp(28px,7vw,42px);text-align:center}
+.sub{color:var(--suave);font-size:17px;text-align:center;max-width:580px;margin:14px auto 0}
+section{padding:58px 0}
 .pill{display:inline-flex;align-items:center;gap:7px;background:var(--bege);color:var(--terra-esc);font-size:14px;font-weight:600;padding:8px 18px;border-radius:999px}
 .pill-wrap{text-align:center;margin-bottom:18px}
-.btn{display:block;text-align:center;background:var(--terra);color:#fff;font-size:18px;font-weight:700;padding:18px 28px;border-radius:999px;text-decoration:none;box-shadow:0 12px 28px rgba(194,120,92,.35);transition:transform .15s,background .15s}
-.btn:active{transform:scale(.98);background:var(--terra-esc)}
+.btn{position:relative;overflow:hidden;display:block;text-align:center;background:var(--terra);color:#fff;font-size:18px;font-weight:700;padding:18px 28px;border-radius:999px;text-decoration:none;box-shadow:0 12px 28px rgba(194,120,92,.35);transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);background:var(--terra-esc);box-shadow:0 18px 36px rgba(194,120,92,.42)}
+.btn:active{transform:scale(.98)}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{0%,55%{left:-80%}85%,100%{left:130%}}
 .micro{text-align:center;font-size:14px;color:var(--suave);margin-top:14px}
+.link-dentro{display:block;text-align:center;margin-top:16px;color:var(--tinta);font-weight:600;font-size:15.5px;text-decoration:underline;text-underline-offset:4px}
+/* animações de entrada ao rolar (só com JS; sem JS tudo visível) */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s);will-change:opacity,transform}
+.js .rv-l{transform:translateX(-40px)}
+.js .rv-r{transform:translateX(40px)}
+.js .rv-z{transform:scale(.92)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn::after{animation:none}.faixa{animation:none!important}.stars span{animation:none!important}}
 /* topo */
 .topo{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1080px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15.5px;white-space:nowrap}
 .logo .marca{width:36px;height:36px;flex:0 0 auto;border-radius:11px;background:var(--terra);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
-.topo .moeda{font-size:13.5px;color:var(--tinta);font-weight:600;white-space:nowrap}
+.topo .moeda{font-size:13.5px;font-weight:600;white-space:nowrap}
 /* hero */
-.hero{padding:26px 0 48px;text-align:center}
+.hero{padding:26px 0 52px;text-align:center}
 .stars{color:var(--ouro);font-size:26px;letter-spacing:6px;line-height:1}
+.stars span{display:inline-block;animation:estrela .6s cubic-bezier(.34,1.56,.64,1) both}
+.stars span:nth-child(2){animation-delay:.08s}.stars span:nth-child(3){animation-delay:.16s}.stars span:nth-child(4){animation-delay:.24s}.stars span:nth-child(5){animation-delay:.32s}
+@keyframes estrela{from{opacity:0;transform:scale(.3) rotate(-30deg)}to{opacity:1;transform:none}}
 .hero .pill{margin-top:18px}
-.hero h1{font-size:clamp(34px,8.6vw,52px);margin:22px auto 16px;max-width:600px}
+.hero h1{font-size:clamp(34px,8.6vw,54px);margin:22px auto 16px;max-width:620px}
 .hero h1 .destaque{color:var(--terra);background:var(--bege2);border-radius:8px;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.bullets{list-style:none;max-width:520px;margin:26px auto 30px;display:grid;gap:16px}
-.bullets li{position:relative;padding:0 8px 0 34px;font-size:17px;text-align:center}
+.bullets{list-style:none;max-width:560px;margin:26px auto 30px;display:grid;gap:16px;text-align:left}
+.bullets li{position:relative;padding-left:34px;font-size:17px}
 .bullets li::before{content:"✓";position:absolute;left:0;top:0;color:var(--terra);font-weight:800;font-size:18px}
-.hero .btn{max-width:520px;margin:0 auto}
-.hero-img{border-radius:20px;border:1px solid var(--linha);box-shadow:0 24px 50px rgba(120,80,55,.18);margin:34px auto 0;width:100%}
+@media(min-width:760px){.bullets{grid-template-columns:1fr 1fr;max-width:640px}}
+.hero .btn{max-width:540px;margin:0 auto}
+.hero-img{border-radius:20px;border:1px solid var(--linha);box-shadow:0 24px 50px rgba(120,80,55,.18);margin:36px auto 0;width:100%}
+@media(min-width:900px){.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;text-align:left}.hero h1{margin-left:0}.hero .sub{text-align:left;margin-left:0}.bullets{margin-left:0}.hero .btn{margin-left:0}.hero .micro,.hero .link-dentro{text-align:left}.hero-img{margin-top:0}}
 /* plataformas */
 .plataformas{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:30px 0 34px;text-align:center;background:#FDFBF8}
 .plataformas p{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--suave);font-weight:600;margin-bottom:18px}
@@ -49,42 +64,74 @@ section{padding:56px 0}
 .plataformas .lista span{display:inline-flex;align-items:center;gap:8px}
 .plataformas .selo{width:26px;height:26px;border-radius:7px;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:15px;font-weight:800}
 .s-airbnb{color:#FF5A5F}.s-booking{background:#003580}.s-vrbo{background:#0E214B;font-size:11px!important}.s-expedia{background:#141D38}.s-trip{color:#00AA6C}
-/* cards de benefício */
-.grid{display:grid;gap:16px;margin-top:34px}
+/* carrossel marquee */
+.carrossel{overflow:hidden;margin:38px 0 8px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.faixa{display:flex;gap:18px;width:max-content;animation:desliza 46s linear infinite}
+.carrossel:hover .faixa,.carrossel:active .faixa{animation-play-state:paused}
+@keyframes desliza{to{transform:translateX(-50%)}}
+.faixa img{width:250px;height:250px;object-fit:cover;border-radius:18px;border:1px solid var(--linha);box-shadow:0 14px 30px rgba(120,80,55,.14)}
+/* cards */
+.grid{display:grid;gap:16px;margin-top:36px}
 @media(min-width:600px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:26px 24px;box-shadow:0 6px 18px rgba(120,80,55,.05)}
-.card .ico{width:52px;height:52px;border-radius:50%;background:var(--bege);color:var(--terra);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}
+@media(min-width:900px){.grid3{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:26px 24px;box-shadow:0 6px 18px rgba(120,80,55,.05);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(120,80,55,.13)}
+.card .ico{width:52px;height:52px;border-radius:50%;background:var(--bege);color:var(--terra);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px;transition:transform .3s}
+.card:hover .ico{transform:scale(1.12) rotate(-6deg)}
 .card h3{font-size:21px;margin-bottom:8px}
 .card p{font-size:16px;color:var(--suave)}
-/* dentro */
-.item{margin-top:44px}
-.item .foto{border:1px solid var(--bege2);border-radius:20px;padding:10px;background:#FDFBF8}
-.item .foto img{border-radius:14px;width:100%}
+.cta-meio{margin-top:38px}.cta-meio .btn{max-width:540px;margin:0 auto}
+/* tudo listado */
+.listado{display:grid;gap:34px;margin-top:40px;align-items:center}
+@media(min-width:900px){.listado{grid-template-columns:1.05fr .95fr}}
+.principal{list-style:none;display:grid;gap:22px}
+.principal li{display:flex;gap:14px}
+.principal .check{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--bege);color:var(--terra-esc);display:flex;align-items:center;justify-content:center;font-weight:800;margin-top:2px}
+.principal h3{font-size:20px;margin-bottom:4px}
+.principal p{color:var(--suave);font-size:15.5px}
+.tambem{margin-top:28px}
+.tambem h3{font-size:19px;margin-bottom:12px}
+.tambem ul{list-style:none;display:grid;gap:9px;font-size:16px}
+.tambem li{padding-left:28px;position:relative}
+.tambem li::before{content:"✦";position:absolute;left:2px;color:var(--terra)}
+.foto-grande{border:1px solid var(--bege2);border-radius:22px;padding:10px;background:#FDFBF8;box-shadow:0 20px 44px rgba(120,80,55,.12)}
+.foto-grande img{border-radius:16px;width:100%}
+/* itens */
+.item{margin-top:52px}
+@media(min-width:900px){.item{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.item:nth-child(even) .foto{order:2}}
+.item .foto{border:1px solid var(--bege2);border-radius:20px;padding:10px;background:#FDFBF8;overflow:hidden}
+.item .foto img{border-radius:14px;width:100%;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+.item .foto:hover img{transform:scale(1.035)}
 .item .cab{display:flex;gap:14px;align-items:flex-start;margin:22px 0 10px}
+@media(min-width:900px){.item .cab{margin-top:0}}
 .item .num{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--bege);color:var(--terra-esc);font-family:Georgia,serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center}
-.item h3{font-size:25px;padding-top:4px}
-.item>p{color:var(--suave);font-size:16.5px;margin-bottom:14px}
+.item h3{font-size:26px;padding-top:4px}
+.item .txt>p{color:var(--suave);font-size:16.5px;margin-bottom:14px}
 .item ul{list-style:none;display:grid;gap:8px;font-size:16px}
+@media(min-width:600px){.item ul{grid-template-columns:1fr 1fr}}
 .item ul li{padding-left:28px;position:relative}
 .item ul li::before{content:"✓";position:absolute;left:0;color:var(--terra);font-weight:800}
 /* bônus */
-.bonus{background:var(--branco);border:1px solid var(--linha);border-radius:22px;padding:34px 26px;box-shadow:0 10px 30px rgba(120,80,55,.07)}
-.bonus ul{list-style:none;display:grid;gap:14px;margin-top:22px;font-size:16.5px}
+.bonus-grid{display:grid;gap:34px;margin-top:38px;align-items:center}
+@media(min-width:900px){.bonus-grid{grid-template-columns:1fr 1fr}}
+.bonus ul{list-style:none;display:grid;gap:14px;font-size:16.5px}
 .bonus li{padding-left:30px;position:relative}
 .bonus li::before{content:"★";position:absolute;left:0;color:var(--ouro)}
 /* passos */
-.passos{display:grid;gap:16px;margin-top:34px}
+.passos{display:grid;gap:16px;margin-top:36px}
 @media(min-width:600px){.passos{grid-template-columns:1fr 1fr}}
-.passo{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:26px 24px;text-align:center}
+@media(min-width:900px){.passos{grid-template-columns:repeat(4,1fr)}}
+.passo{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:26px 24px;text-align:center;transition:transform .3s,box-shadow .3s}
+.passo:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(120,80,55,.13)}
 .passo b{display:flex;width:46px;height:46px;border-radius:50%;background:var(--bege);color:var(--terra-esc);font-family:Georgia,serif;font-size:21px;align-items:center;justify-content:center;margin:0 auto 14px}
 .passo h3{font-size:21px;margin-bottom:6px}
 .passo p{font-size:15.5px;color:var(--suave)}
 /* oferta */
-.oferta-card{background:var(--branco);border:1px solid var(--linha);border-radius:24px;padding:34px 26px;box-shadow:0 24px 55px rgba(120,80,55,.14);margin-top:34px}
-.oferta-card img{border-radius:16px;border:1px solid var(--linha);margin-bottom:24px;width:100%}
+.oferta-card{background:var(--branco);border:1px solid var(--linha);border-radius:24px;padding:34px 26px;box-shadow:0 24px 55px rgba(120,80,55,.14);margin-top:36px}
+.oferta-card>img{border-radius:16px;border:1px solid var(--linha);margin-bottom:24px;width:100%}
 .preco{text-align:center}
 .preco .de{color:var(--suave);text-decoration:line-through;font-size:18px}
-.preco .por{font-family:Georgia,serif;font-size:64px;font-weight:700;line-height:1.05}
+.preco .por{font-family:Georgia,serif;font-size:68px;font-weight:700;line-height:1.05}
 .preco .cond{font-size:15.5px;color:var(--suave)}
 .inclui{list-style:none;display:grid;gap:11px;margin:24px 0;font-size:16.5px}
 .inclui li{padding-left:30px;position:relative}
@@ -92,19 +139,23 @@ section{padding:56px 0}
 .garantia{display:flex;gap:16px;align-items:flex-start;background:var(--fundo);border:1px dashed #D8BFA9;border-radius:16px;padding:18px;margin-top:20px;font-size:15px;color:var(--suave)}
 .garantia b{color:var(--tinta)}
 .garantia .selo-g{flex:0 0 auto;width:56px;height:56px;border-radius:50%;background:var(--terra);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;line-height:1}
-.garantia .selo-g span{font-size:20px}
-.garantia .selo-g small{font-size:9px;letter-spacing:.1em}
+.garantia .selo-g span{font-size:20px}.garantia .selo-g small{font-size:9px;letter-spacing:.1em}
 /* faq */
-.faq details{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:19px 22px;margin-bottom:12px}
+.faq details{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:19px 22px;margin-bottom:12px;transition:box-shadow .3s}
+.faq details[open]{box-shadow:0 14px 30px rgba(120,80,55,.1)}
 .faq summary{font-weight:700;cursor:pointer;font-size:16.5px;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";float:right;color:var(--terra);font-weight:800;font-size:20px;line-height:1}
-.faq details[open] summary::after{content:"–"}
+.faq summary::after{content:"+";float:right;color:var(--terra);font-weight:800;font-size:22px;line-height:1;transition:transform .35s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .resp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.22,.61,.36,1)}
+.faq details[open] .resp{grid-template-rows:1fr}
+.faq .resp>div{overflow:hidden}
 .faq details p{margin:12px 0 0;color:var(--suave);font-size:15.5px}
 footer{padding:36px 0 120px;text-align:center;font-size:13px;color:var(--suave);border-top:1px solid var(--linha)}
 footer p{max-width:560px;margin:0 auto 9px}
 /* barra fixa */
-.barra{position:fixed;left:0;right:0;bottom:0;background:rgba(253,251,248,.97);backdrop-filter:blur(8px);border-top:1px solid var(--linha);padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;z-index:50}
+.barra{position:fixed;left:0;right:0;bottom:0;background:rgba(253,251,248,.97);backdrop-filter:blur(8px);border-top:1px solid var(--linha);padding:12px 18px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;z-index:50;transform:translateY(110%);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.barra.mostra{transform:none}
 .barra .valor{font-family:Georgia,serif;font-size:21px;white-space:nowrap}
 .barra .valor s{color:var(--suave);font-size:17px;margin-right:6px}
 .barra .btn{padding:15px 30px;font-size:17px;white-space:nowrap}
@@ -112,8 +163,6 @@ footer p{max-width:560px;margin:0 auto 9px}
 </style>
 </head>
 <body>
-
-<!-- ============ TOPO ============ -->
 <div class="topo">
   <div class="logo"><span class="marca">★</span> Kit do Anfitrião 5 Estrelas</div>
   <div class="moeda">R$ · Pix e cartão</div>
@@ -121,27 +170,30 @@ footer p{max-width:560px;margin:0 auto 9px}
 
 <!-- ============ HERO ============ -->
 <header class="hero">
-  <div class="wrap">
-    <div class="stars" aria-hidden="true">★★★★★</div>
-    <span class="pill">Para anfitriões de Airbnb e aluguel por temporada</span>
-    <h1>Pare de perder avaliação 5 estrelas por uma hospedagem <span class="destaque">mal montada</span></h1>
-    <p class="sub">A maioria dos anfitriões perde reserva de volta porque parece amadora, não pelo imóvel. Este kit entrega o Manual do Hóspede de 20 páginas, 62 placas para a casa, 25+ checklists de limpeza, kit de redes sociais e planilha de lucros — tudo pronto para editar no Canva grátis, num download só.</p>
-    <ul class="bullets">
-      <li>Um Manual do Hóspede de 20 páginas que o hóspede realmente lê</li>
-      <li>62 placas da casa em 4 tamanhos, prontas para pendurar</li>
-      <li>25+ checklists de limpeza e organização, cômodo a cômodo</li>
-      <li>Editável no Canva grátis, em qualquer aparelho</li>
-    </ul>
-    <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
-    <a class="btn" href="#oferta">Baixar o Kit Completo por R$ 27</a>
-    <p class="micro">Download imediato • Funciona no Canva grátis • Pagamento único</p>
-    <img class="hero-img" src="assets/mockup-hero.webp" alt="Kit do Anfitrião 5 Estrelas: manual do hóspede, regras da casa, placa de Wi-Fi, checklist de limpeza, planilha de lucros e guia no celular" width="1200" height="570" fetchpriority="high">
+  <div class="wide hero-grid">
+    <div>
+      <div class="stars" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <span class="pill rv in">Para anfitriões de Airbnb e aluguel por temporada</span>
+      <h1>Pare de perder avaliação 5 estrelas por uma hospedagem <span class="destaque">mal montada</span></h1>
+      <p class="sub">A maioria dos anfitriões perde reserva de volta porque parece amadora, não pelo imóvel. Este kit entrega o Manual do Hóspede de 20 páginas, 62 placas para a casa, 25+ checklists de limpeza, kit de redes sociais e planilha de lucros — tudo pronto para editar no Canva grátis, num download só.</p>
+      <ul class="bullets">
+        <li>Um Manual do Hóspede de 20 páginas que o hóspede realmente lê</li>
+        <li>62 placas da casa em 4 tamanhos, prontas para pendurar</li>
+        <li>25+ checklists de limpeza e organização, cômodo a cômodo</li>
+        <li>Editável no Canva grátis, em qualquer aparelho</li>
+      </ul>
+      <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
+      <a class="btn" href="#oferta">Baixar o Kit Completo por R$ 27</a>
+      <a class="link-dentro" href="#dentro">Ver o que vem dentro</a>
+      <p class="micro">Download imediato • Funciona no Canva grátis • Pagamento único</p>
+    </div>
+    <img class="hero-img rv rv-r" src="assets/mockup-hero.webp" alt="Kit do Anfitrião 5 Estrelas: 500+ templates editáveis no Canva" width="1200" height="800" fetchpriority="high">
   </div>
 </header>
 
 <!-- ============ PLATAFORMAS ============ -->
 <div class="plataformas">
-  <div class="wrap">
+  <div class="wrap rv">
     <p>Funciona em qualquer plataforma que você hospeda</p>
     <div class="lista">
       <span><span class="s-airbnb">⌂</span> Airbnb</span>
@@ -153,204 +205,253 @@ footer p{max-width:560px;margin:0 auto 9px}
   </div>
 </div>
 
-<!-- ============ 500+ TEMPLATES ============ -->
-<section style="padding-bottom:8px">
+<!-- ============ 500+ TEMPLATES + CARROSSEL ============ -->
+<section style="padding-bottom:20px">
   <div class="wrap">
-    <div class="pill-wrap"><span class="pill">▤ Dentro do Kit</span></div>
-    <h2>500+ Templates.<br>Um Download Só.</h2>
-    <p class="sub">Tudo que você precisa para montar seu Airbnb: desenhado, formatado e pronto para editar.</p>
+    <div class="pill-wrap rv"><span class="pill">▤ Dentro do Kit</span></div>
+    <h2 class="rv">500+ Templates.<br>Um Download Só.</h2>
+    <p class="sub rv">Tudo que você precisa para montar seu Airbnb: desenhado, formatado e pronto para editar.</p>
+  </div>
+  <div class="carrossel rv rv-z" aria-label="Amostras dos templates do kit">
+    <div class="faixa" id="faixa">
+      <img src="assets/manual.webp" alt="Manual do Hóspede imprimível" width="840" height="840" loading="lazy">
+      <img src="assets/digital.webp" alt="Manual digital interativo no celular" width="840" height="840" loading="lazy">
+      <img src="assets/placas.webp" alt="62 placas para a casa" width="840" height="840" loading="lazy">
+      <img src="assets/social.webp" alt="Kit de redes sociais" width="840" height="840" loading="lazy">
+      <img src="assets/checklist.webp" alt="Checklists de limpeza" width="840" height="840" loading="lazy">
+      <img src="assets/planilha.webp" alt="Planilha de lucros" width="840" height="840" loading="lazy">
+      <img src="assets/cartoes.webp" alt="Cartões de boas-vindas" width="840" height="840" loading="lazy">
+      <img src="assets/whatsapp.webp" alt="52 mensagens prontas de WhatsApp" width="840" height="840" loading="lazy">
+    </div>
+  </div>
+  <div class="wrap cta-meio rv">
+    <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
+    <a class="btn" href="#oferta">Baixar o Kit Completo por R$ 27</a>
   </div>
 </section>
 
 <!-- ============ BENEFÍCIOS ============ -->
 <section>
-  <div class="wrap">
-    <h2>Como é um Airbnb nota máxima de verdade?</h2>
-    <p class="sub">Ele tem um Manual do Hóspede caprichado, placas claras, um sistema de limpeza que funciona e presença nas redes sociais. Este kit entrega tudo isso num download só.</p>
-    <div class="grid">
-      <div class="card"><div class="ico">◷</div><h3>Monte seu imóvel ainda hoje à tarde</h3><p>Abra um template, troque o nome da casa e a senha do Wi-Fi, exporte. Nada de tela em branco, nada de horas perdidas.</p></div>
-      <div class="card"><div class="ico">♡</div><h3>Custa menos que 1 hora de designer</h3><p>Um designer cobra caro por peça. Este kit é pagamento único e você usa em todos os imóveis que tiver.</p></div>
-      <div class="card"><div class="ico">✎</div><h3>Sem saber design</h3><p>Troque cor, fonte e texto no Canva grátis. Se você sabe clicar e digitar, sabe deixar tudo com a sua cara.</p></div>
-      <div class="card"><div class="ico">★</div><h3>O hóspede percebe a diferença</h3><p>Um manual impresso e placas claras fazem o hóspede se sentir cuidado — e isso aparece nas avaliações.</p></div>
-      <div class="card"><div class="ico">▦</div><h3>Todos os templates num lugar só</h3><p>Manual, placas, checklists, redes sociais, planilha. Sem caçar template em cinco lugares diferentes.</p></div>
-      <div class="card"><div class="ico">▤</div><h3>Saiba quanto seu imóvel realmente lucra</h3><p>A planilha de lucros e o calendário de redes sociais transformam sua hospedagem num negócio que dá para medir e fazer crescer.</p></div>
+  <div class="wide">
+    <h2 class="rv">Como é um Airbnb nota máxima de verdade?</h2>
+    <p class="sub rv">Ele tem um Manual do Hóspede caprichado, placas claras, um sistema de limpeza que funciona e presença nas redes sociais. Este kit entrega tudo isso num download só.</p>
+    <div class="grid grid3">
+      <div class="card rv"><div class="ico">◷</div><h3>Monte seu imóvel ainda hoje à tarde</h3><p>Abra um template, troque o nome da casa e a senha do Wi-Fi, exporte. Nada de tela em branco, nada de horas perdidas.</p></div>
+      <div class="card rv" style="--d:.08s"><div class="ico">♡</div><h3>Custa menos que 1 hora de designer</h3><p>Um designer cobra caro por peça. Este kit é pagamento único e você usa em todos os imóveis que tiver.</p></div>
+      <div class="card rv" style="--d:.16s"><div class="ico">✎</div><h3>Sem saber design</h3><p>Troque cor, fonte e texto no Canva grátis. Se você sabe clicar e digitar, sabe deixar tudo com a sua cara.</p></div>
+      <div class="card rv"><div class="ico">★</div><h3>O hóspede percebe a diferença</h3><p>Um manual impresso e placas claras fazem o hóspede se sentir cuidado — e isso aparece nas avaliações.</p></div>
+      <div class="card rv" style="--d:.08s"><div class="ico">▦</div><h3>Todos os templates num lugar só</h3><p>Manual, placas, checklists, redes sociais, planilha. Sem caçar template em cinco lugares diferentes.</p></div>
+      <div class="card rv" style="--d:.16s"><div class="ico">▤</div><h3>Saiba quanto seu imóvel realmente lucra</h3><p>A planilha de lucros e o calendário de redes sociais transformam sua hospedagem num negócio que dá para medir e fazer crescer.</p></div>
     </div>
-    <div style="margin-top:36px">
+    <div class="cta-meio rv">
       <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
-      <a class="btn" href="#oferta" style="max-width:520px;margin:0 auto">Baixar o Kit Completo por R$ 27</a>
+      <a class="btn" href="#oferta">Baixar o Kit Completo por R$ 27</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TUDO LISTADO ============ -->
+<section style="padding-top:8px">
+  <div class="wide">
+    <div class="pill-wrap rv"><span class="pill">▤ O que vem incluso</span></div>
+    <h2 class="rv">500+ Templates.<br>Tudo Listado.</h2>
+    <div class="listado">
+      <div class="rv rv-l">
+        <ul class="principal">
+          <li><span class="check">✓</span><div><h3>Manual do Hóspede Imprimível (20 Páginas)</h3><p>Regras da casa, guia da região, Wi-Fi, emergências, check-out e página de avaliação. Imprima, deixe na mesa e pronto.</p></div></li>
+          <li><span class="check">✓</span><div><h3>Manual Digital Interativo (19 Páginas)</h3><p>PDF clicável que o hóspede abre no celular: toque para ligar, toque para o Wi-Fi, toque para avaliar. Perfeito para o WhatsApp.</p></div></li>
+          <li><span class="check">✓</span><div><h3>Checklists de Limpeza e Inventário (25+ Páginas)</h3><p>Cada cômodo, cada troca de hóspede: checklist do hóspede, limpeza pesada, organização e controle de reposição.</p></div></li>
+        </ul>
+        <div class="tambem">
+          <h3>Também incluso</h3>
+          <ul>
+            <li>Cartões de visita (vários modelos)</li>
+            <li>Kit de redes sociais (80+ posts e stories)</li>
+            <li>Placas para a casa (62 placas)</li>
+            <li>Cartas de boas-vindas</li>
+            <li>Bônus: e-book “Decole seu Airbnb”</li>
+            <li>Cartões de boas-vindas e agradecimento</li>
+            <li>Panfletos de divulgação</li>
+            <li>Bônus: 52 mensagens prontas de WhatsApp</li>
+            <li>Formulário de avaliação do hóspede</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foto-grande rv rv-r"><img src="assets/incluido.webp" alt="Tudo que você precisa: manual, placas, checklists, guia no celular e planilha do Kit do Anfitrião" width="840" height="840" loading="lazy"></div>
     </div>
   </div>
 </section>
 
 <!-- ============ O QUE VEM DENTRO ============ -->
 <section id="dentro" style="padding-top:8px">
-  <div class="wrap">
-    <div class="pill-wrap"><span class="pill">▤ Dentro do seu Kit</span></div>
-    <h2>Tudo que vem no Kit do Anfitrião 5 Estrelas</h2>
-    <p class="sub">Cada template é editável no Canva grátis. Troque o texto, as cores e o logo para combinar com o seu imóvel.</p>
+  <div class="wide">
+    <div class="pill-wrap rv"><span class="pill">▤ Dentro do seu Kit</span></div>
+    <h2 class="rv">Tudo que vem no Kit do Anfitrião 5 Estrelas</h2>
+    <p class="sub rv">Cada template é editável no Canva grátis. Troque o texto, as cores e o logo para combinar com o seu imóvel.</p>
 
     <div class="item">
-      <div class="foto"><img src="assets/manual.webp" alt="Manual do Hóspede imprimível com capa de boas-vindas, regras da casa e senha do Wi-Fi" width="840" height="840" loading="lazy"></div>
-      <div class="cab"><span class="num">1</span><h3>Manual do Hóspede Imprimível (20 Páginas)</h3></div>
-      <p>Hóspede bem informado e bem recebido deixa avaliação melhor. Este manual de 20 páginas responde cada pergunta antes do hóspede pensar em fazer: regras da casa, dicas da região, Wi-Fi, check-out e muito mais. Imprima, deixe na mesa e pronto.</p>
-      <ul>
-        <li>Regras da casa e guia da região</li>
-        <li>Wi-Fi, check-in e check-out explicados</li>
-        <li>Restaurantes, passeios e contatos de emergência</li>
-        <li>Destaques do imóvel e página de avaliação</li>
-        <li>Formato A4, pronto para imprimir</li>
-      </ul>
+      <div class="foto rv rv-l"><img src="assets/manual.webp" alt="Manual do Hóspede imprimível com capa de boas-vindas, regras da casa e senha do Wi-Fi" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-r">
+        <div class="cab"><span class="num">1</span><h3>Manual do Hóspede Imprimível (20 Páginas)</h3></div>
+        <p>Hóspede bem informado e bem recebido deixa avaliação melhor. Este manual de 20 páginas responde cada pergunta antes do hóspede pensar em fazer: regras da casa, dicas da região, Wi-Fi, check-out e muito mais.</p>
+        <ul><li>Índice completo</li><li>Regras da casa</li><li>Guia da região</li><li>Wi-Fi e acesso</li><li>Contatos de emergência</li><li>Check-in e check-out</li><li>Destaques do imóvel</li><li>Restaurantes e passeios</li><li>Página de avaliação</li><li>Formato A4</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="cab"><span class="num">2</span><h3>Manual Digital Interativo (19 Páginas)</h3></div>
-      <p>A versão que o hóspede abre no celular assim que chega — ou antes, pelo WhatsApp. PDF clicável: toque para ligar, toque para conectar no Wi-Fi, toque para avaliar.</p>
-      <ul>
-        <li>PDF interativo clicável, feito para celular</li>
-        <li>Perfeito para enviar no WhatsApp na confirmação da reserva</li>
-        <li>Mesmo conteúdo do manual impresso</li>
-        <li>19 páginas editáveis no Canva e em PDF</li>
-      </ul>
+      <div class="foto rv rv-r"><img src="assets/placas.webp" alt="Placas para a casa: Wi-Fi, regras da casa, check-out às 11h, não fume, bem-vindo e café da manhã" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-l">
+        <div class="cab"><span class="num">2</span><h3>Placas para a Casa (62 Placas)</h3></div>
+        <p>62 placas que cobrem cada canto do imóvel: Wi-Fi, lembrete de check-out, regras da cozinha, rótulos do banheiro, não fume e muito mais. Imprima em casa ou em qualquer gráfica.</p>
+        <ul><li>Placa de Wi-Fi com QR Code</li><li>Lembrete de check-out</li><li>Boas-vindas</li><li>Regras da casa</li><li>Rótulos cozinha e banheiro</li><li>Não fume / não perturbe</li><li>Informações de emergência</li><li>4 tamanhos de impressão</li><li>62 modelos no total</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="foto"><img src="assets/placas.webp" alt="Seis placas para a casa: Wi-Fi com QR Code, regras da casa, check-out às 11h, não fume, bem-vindo e café da manhã" width="840" height="840" loading="lazy"></div>
-      <div class="cab"><span class="num">3</span><h3>Placas para a Casa (62 Placas)</h3></div>
-      <p>62 placas que cobrem cada canto do imóvel: Wi-Fi, lembrete de check-out, regras da cozinha, rótulos do banheiro, não fume e muito mais. Imprima em casa ou em qualquer gráfica.</p>
-      <ul>
-        <li>Placa de Wi-Fi com QR Code e senha</li>
-        <li>Boas-vindas, regras da casa e check-out</li>
-        <li>Rótulos de cozinha e banheiro</li>
-        <li>4 tamanhos de impressão • 62 modelos no total</li>
-      </ul>
+      <div class="foto rv rv-l"><img src="assets/social.webp" alt="Kit de redes sociais com posts de reserva, promoção, avaliação 5 estrelas e agenda aberta" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-r">
+        <div class="cab"><span class="num">3</span><h3>Kit de Redes Sociais (80+ Templates)</h3></div>
+        <p>Reserva direta significa não depender do algoritmo do Airbnb. Estes 80+ templates facilitam postar toda semana: promoções, avaliações, agenda aberta e muito mais.</p>
+        <ul><li>80+ posts para Instagram</li><li>Stories prontos</li><li>Capas e destaques</li><li>Posts de promoção</li><li>Posts de avaliação</li><li>Posts de temporada</li><li>Tudo editável no Canva</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="foto"><img src="assets/checklist.webp" alt="Checklist de limpeza em prancheta com seções de quarto, banheiro, cozinha e sala" width="840" height="840" loading="lazy"></div>
-      <div class="cab"><span class="num">4</span><h3>Checklists de Limpeza e Inventário (25+ Páginas)</h3></div>
-      <p>Avaliação ruim por detalhe de limpeza esquecido custa reserva. Estes checklists cobrem cada cômodo e cada troca de hóspede, para nada passar batido — limpando você ou sua equipe.</p>
-      <ul>
-        <li>Troca de hóspede, limpeza pesada e organização</li>
-        <li>Seções cômodo a cômodo</li>
-        <li>Controle de inventário e reposição de itens</li>
-        <li>25+ páginas em formato A4</li>
-      </ul>
+      <div class="foto rv rv-r"><img src="assets/digital.webp" alt="Manual digital interativo em três celulares: boas-vindas, regras da casa e dicas da região" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-l">
+        <div class="cab"><span class="num">4</span><h3>Manual Digital Interativo (19 Páginas)</h3></div>
+        <p>A versão que o hóspede abre no celular assim que chega — ou antes, pelo WhatsApp. Cada link é clicável: toque para ligar, toque para conectar no Wi-Fi, toque para avaliar.</p>
+        <ul><li>PDF interativo clicável</li><li>Feito para celular</li><li>Regras e guia da região</li><li>Emergência em um toque</li><li>Wi-Fi em um toque</li><li>Pronto para o WhatsApp</li><li>19 páginas editáveis</li><li>Canva e PDF</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="foto"><img src="assets/social.webp" alt="Kit de redes sociais com seis templates: reserve sua estadia, promoção, avaliação 5 estrelas, café da manhã, vista para o mar e agenda aberta" width="840" height="840" loading="lazy"></div>
-      <div class="cab"><span class="num">5</span><h3>Kit de Redes Sociais (80+ Templates)</h3></div>
-      <p>Reserva direta significa não depender do algoritmo do Airbnb. Estes 80+ templates facilitam postar toda semana: promoções, avaliações, agenda aberta e muito mais.</p>
-      <ul>
-        <li>80+ posts e stories para Instagram</li>
-        <li>Templates de promoção e de avaliação de hóspede</li>
-        <li>Capas e destaques prontos</li>
-        <li>Tudo editável no Canva</li>
-      </ul>
+      <div class="foto rv rv-l"><img src="assets/checklist.webp" alt="Checklists de limpeza em prancheta: quarto, banheiro, cozinha e sala" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-r">
+        <div class="cab"><span class="num">5</span><h3>Checklists de Limpeza e Inventário (25+ Páginas)</h3></div>
+        <p>Avaliação ruim por detalhe de limpeza esquecido custa reserva. Estes checklists cobrem cada cômodo e cada troca de hóspede, para nada passar batido — limpando você ou sua equipe.</p>
+        <ul><li>Troca de hóspede</li><li>Limpeza pesada</li><li>Organização do imóvel</li><li>Inventário completo</li><li>Cômodo a cômodo</li><li>Manutenção da temporada</li><li>Controle de reposição</li><li>25+ páginas em A4</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="foto"><img src="assets/planilha.webp" alt="Planilha de lucros da hospedagem em laptop, com receitas, despesas, lucro mensal e gráfico" width="840" height="840" loading="lazy"></div>
-      <div class="cab"><span class="num">6</span><h3>Planilha de Lucros e Custos</h3></div>
-      <p>A maioria dos anfitriões não sabe se o imóvel dá lucro de verdade — só torce. Esta planilha no Google Sheets mostra exatamente quanto cada imóvel fatura, custa e sobra, mês a mês, em reais.</p>
-      <ul>
-        <li>Receitas e despesas mês a mês</li>
-        <li>Comparativo entre imóveis e visão do ano</li>
-        <li>Calendário de redes sociais incluso</li>
-        <li>9 abas prontas, fórmulas automáticas</li>
-      </ul>
+      <div class="foto rv rv-r"><img src="assets/planilha.webp" alt="Planilha de lucros em laptop e tablet com receitas, despesas e lucro do mês" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-l">
+        <div class="cab"><span class="num">6</span><h3>Planilha de Lucros e Custos</h3></div>
+        <p>A maioria dos anfitriões não sabe se o imóvel dá lucro de verdade — só torce. Esta planilha no Google Sheets mostra exatamente quanto cada imóvel fatura, custa e sobra, mês a mês, em reais.</p>
+        <ul><li>Receitas e despesas</li><li>Resumo mensal</li><li>Comparativo de imóveis</li><li>Visão do ano</li><li>Projeção de 5 anos</li><li>Cálculos automáticos</li><li>Calendário social</li><li>9 abas prontas</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="cab"><span class="num">7</span><h3>Cartões de Boas-Vindas e Agradecimento</h3></div>
-      <p>Um detalhe pequeno que fica na memória do hóspede muito depois do check-out. Deixe um cartão de boas-vindas na chegada e um de agradecimento na saída: anfitrião que capricha é o que o hóspede indica.</p>
-      <ul>
-        <li>20 modelos de cartão no total</li>
-        <li>Prontos para imprimir, editáveis no Canva</li>
-      </ul>
+      <div class="foto rv rv-l"><img src="assets/cartoes.webp" alt="Cartões de boas-vindas e agradecimento em leque" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-r">
+        <div class="cab"><span class="num">7</span><h3>Cartões de Boas-Vindas e Agradecimento</h3></div>
+        <p>Um detalhe pequeno que fica na memória do hóspede muito depois do check-out. Deixe um cartão de boas-vindas na chegada e um de agradecimento na saída: anfitrião que capricha é o que o hóspede indica.</p>
+        <ul><li>Cartões de boas-vindas</li><li>Cartões de agradecimento</li><li>20 modelos no total</li><li>Prontos para imprimir</li><li>Vários estilos</li><li>Texto e cores editáveis</li><li>Qualquer gráfica imprime</li><li>Editável no Canva</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="cab"><span class="num">8</span><h3>Cartões de Visita</h3></div>
-      <p>Entregue em restaurantes, passeios e comércios da região. Cada parceiro com seu cartão na mão é um canal de reserva que não custa comissão de plataforma.</p>
-      <ul>
-        <li>Vários modelos, frente e verso</li>
-        <li>Com QR Code para reserva direta</li>
-      </ul>
+      <div class="foto rv rv-r"><img src="assets/visita.webp" alt="Cartões de visita com QR Code para reserva direta" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-l">
+        <div class="cab"><span class="num">8</span><h3>Cartões de Visita</h3></div>
+        <p>Entregue em restaurantes, passeios e comércios da região. Cada parceiro com seu cartão na mão é um canal de reserva que não custa comissão de plataforma.</p>
+        <ul><li>Vários modelos</li><li>Frente e verso</li><li>QR Code de reserva direta</li><li>Seus contatos</li><li>Redes sociais</li><li>Pronto para imprimir</li><li>Editável no Canva grátis</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="cab"><span class="num">9</span><h3>Cartas de Boas-Vindas</h3></div>
-      <p>Uma carta de boas-vindas com a sua identidade define o tom antes do hóspede desfazer a mala. Use impressa no manual ou envie antes da chegada, com check-in e regras.</p>
-      <ul>
-        <li>Carta de boas-vindas e mensagem pré-chegada</li>
-        <li>Instruções de check-in prontas para adaptar</li>
-      </ul>
+      <div class="foto rv rv-l"><img src="assets/cartas.webp" alt="Cartas de boas-vindas com envelope bege" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-r">
+        <div class="cab"><span class="num">9</span><h3>Cartas de Boas-Vindas</h3></div>
+        <p>Uma carta de boas-vindas com a sua identidade define o tom antes do hóspede desfazer a mala. Use impressa no manual ou envie antes da chegada, com check-in e regras.</p>
+        <ul><li>Carta com sua identidade</li><li>Mensagem pré-chegada</li><li>Instruções de check-in</li><li>Vários estilos</li><li>Editável no Canva grátis</li></ul>
+      </div>
     </div>
 
     <div class="item">
-      <div class="cab"><span class="num">10</span><h3>Panfletos de Divulgação</h3></div>
-      <p>Deixe em cafés, pontos turísticos e comércios movimentados da região. Um panfleto bem colocado traz reserva direta, sem pagar a taxa da plataforma.</p>
-      <ul>
-        <li>Modelos com QR Code e link de reserva</li>
-        <li>Prontos para imprimir em vários tamanhos</li>
-      </ul>
+      <div class="foto rv rv-r"><img src="assets/panfletos.webp" alt="Panfletos de divulgação com foto da casa e QR Code" width="840" height="840" loading="lazy"></div>
+      <div class="txt rv rv-l">
+        <div class="cab"><span class="num">10</span><h3>Panfletos de Divulgação</h3></div>
+        <p>Deixe em cafés, pontos turísticos e comércios movimentados da região. Um panfleto bem colocado traz reserva direta, sem pagar a taxa da plataforma.</p>
+        <ul><li>Divulgação do imóvel</li><li>Modelos de promoção</li><li>QR Code e link</li><li>Prontos para imprimir</li><li>Vários tamanhos</li><li>Editável no Canva</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VEJA EM AÇÃO ============ -->
+<section style="padding-top:8px">
+  <div class="wide">
+    <div class="pill-wrap rv"><span class="pill">✎ Veja em ação</span></div>
+    <h2 class="rv">Veja como é rápido personalizar no Canva</h2>
+    <p class="sub rv">Abra um template, troque o texto, troque as cores, exporte. O processo inteiro leva menos de dois minutos.</p>
+    <div class="foto-grande rv rv-z" style="max-width:760px;margin:38px auto 0"><img src="assets/editar.webp" alt="Edite os templates do seu jeito no celular e no tablet, editável no Canva" width="840" height="840" loading="lazy"></div>
+    <div class="cta-meio rv">
+      <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
+      <a class="btn" href="#oferta">Baixar o Kit Completo por R$ 27</a>
     </div>
   </div>
 </section>
 
 <!-- ============ BÔNUS ============ -->
 <section style="padding-top:8px">
-  <div class="wrap">
-    <div class="bonus">
-      <div class="pill-wrap"><span class="pill">★ Bônus inclusos</span></div>
-      <h2>Bônus: 52 Mensagens Prontas de WhatsApp</h2>
-      <p class="sub">O anfitrião brasileiro vive no WhatsApp — então o kit traz as mensagens prontas para copiar e colar, do primeiro contato ao pedido de avaliação.</p>
-      <ul>
-        <li><b>52 mensagens prontas de WhatsApp</b> — confirmação de reserva, check-in, regras, check-out e pedido de avaliação</li>
-        <li><b>E-book “Decole seu Airbnb”</b> — preço certo, avaliação 5 estrelas e reserva direta sem depender da plataforma</li>
-        <li><b>42 templates de Reels</b> para divulgar a hospedagem em vídeo</li>
-        <li><b>Formulário de avaliação do hóspede</b> pronto para imprimir</li>
-      </ul>
+  <div class="wide bonus">
+    <div class="pill-wrap rv"><span class="pill">★ Bônus inclusos</span></div>
+    <h2 class="rv">Bônus: e-book “Decole seu Airbnb” + 52 mensagens de WhatsApp</h2>
+    <p class="sub rv">O e-book traz as táticas dos anfitriões nota máxima: preço certo, avaliação 5 estrelas e reserva direta sem depender da plataforma. E o anfitrião brasileiro vive no WhatsApp — então o kit traz as mensagens prontas para copiar e colar.</p>
+    <div class="bonus-grid">
+      <div class="foto-grande rv rv-l"><img src="assets/ebook.webp" alt="E-book bônus Decole seu Airbnb com 42 roteiros de Reels" width="840" height="840" loading="lazy"></div>
+      <div class="rv rv-r">
+        <ul>
+          <li><b>E-book “Decole seu Airbnb”</b> — preço, avaliação 5 estrelas e reserva direta</li>
+          <li><b>52 mensagens prontas de WhatsApp</b> — confirmação, check-in, regras, check-out e pedido de avaliação</li>
+          <li><b>42 templates de Reels</b> para divulgar a hospedagem em vídeo</li>
+          <li><b>Formulário de avaliação do hóspede</b> pronto para imprimir</li>
+          <li>Cartões de boas-vindas e agradecimento</li>
+          <li>Panfletos de divulgação</li>
+        </ul>
+        <div class="foto-grande" style="margin-top:26px"><img src="assets/whatsapp.webp" alt="52 mensagens prontas de WhatsApp para copiar e colar" width="840" height="840" loading="lazy"></div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============ POR QUE ESTE KIT ============ -->
 <section style="padding-top:8px">
-  <div class="wrap">
-    <div class="pill-wrap"><span class="pill">▤ Por que este kit</span></div>
-    <h2>Você recebe 500+ templates num download só</h2>
-    <p class="sub">Edite no Canva grátis no computador, tablet ou celular. Troque o texto, as cores e o logo para combinar com o seu imóvel.</p>
-    <div class="grid">
-      <div class="card"><div class="ico">◷</div><h3>Monte ainda hoje</h3><p>Cada template já vem desenhado e formatado. Adicione os dados do seu imóvel e exporte — sem trabalho de design, sem começar do zero.</p></div>
-      <div class="card"><div class="ico">♡</div><h3>Um preço, todos os imóveis</h3><p>Pague uma vez e use os templates em todos os imóveis que você hospeda. Sem taxa por anúncio, sem mensalidade.</p></div>
-      <div class="card"><div class="ico">✎</div><h3>Canva grátis é tudo que você precisa</h3><p>A versão gratuita do Canva edita todos os templates do kit, em qualquer aparelho.</p></div>
+  <div class="wide">
+    <div class="pill-wrap rv"><span class="pill">▤ Por que este kit</span></div>
+    <h2 class="rv">Você recebe 500+ templates num download só</h2>
+    <p class="sub rv">Edite no Canva grátis no computador, tablet ou celular. Troque o texto, as cores e o logo para combinar com o seu imóvel.</p>
+    <div class="grid grid3">
+      <div class="card rv"><div class="ico">◷</div><h3>Monte ainda hoje</h3><p>Cada template já vem desenhado e formatado. Adicione os dados do seu imóvel e exporte — sem trabalho de design, sem começar do zero.</p></div>
+      <div class="card rv" style="--d:.08s"><div class="ico">♡</div><h3>Um preço, todos os imóveis</h3><p>Pague uma vez e use os templates em todos os imóveis que você hospeda. Sem taxa por anúncio, sem mensalidade.</p></div>
+      <div class="card rv" style="--d:.16s"><div class="ico">✎</div><h3>Canva grátis é tudo que você precisa</h3><p>A versão gratuita do Canva edita todos os templates do kit, em qualquer aparelho.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ============ COMO FUNCIONA ============ -->
 <section style="padding-top:8px">
-  <div class="wrap">
-    <h2>Como Funciona</h2>
-    <p class="sub">Comece em minutos, com acesso digital imediato.</p>
+  <div class="wide">
+    <h2 class="rv">Como Funciona</h2>
+    <p class="sub rv">Comece em minutos, com acesso digital imediato.</p>
     <div class="passos">
-      <div class="passo"><b>1</b><h3>Compre</h3><p>Conclua o pagamento seguro no Pix ou cartão.</p></div>
-      <div class="passo"><b>2</b><h3>Baixe</h3><p>Receba na hora o acesso com os links de todos os templates.</p></div>
-      <div class="passo"><b>3</b><h3>Personalize</h3><p>Edite no Canva grátis: nome da casa, cores, fotos e Wi-Fi.</p></div>
-      <div class="passo"><b>4</b><h3>Receba melhor</h3><p>Manual na mesa, placas na parede, checklist na mão da equipe.</p></div>
+      <div class="passo rv"><b>1</b><h3>Compre</h3><p>Conclua o pagamento seguro no Pix ou cartão.</p></div>
+      <div class="passo rv" style="--d:.08s"><b>2</b><h3>Baixe</h3><p>Receba na hora o acesso com os links de todos os templates.</p></div>
+      <div class="passo rv" style="--d:.16s"><b>3</b><h3>Personalize</h3><p>Edite no Canva grátis: nome da casa, cores, fotos e Wi-Fi.</p></div>
+      <div class="passo rv" style="--d:.24s"><b>4</b><h3>Receba melhor</h3><p>Manual na mesa, placas na parede, checklist na mão da equipe.</p></div>
     </div>
+    <p class="sub rv" style="margin-top:34px">Tudo nesta página vem num download só: manual, placas, checklists, redes sociais, planilha e os bônus. Sem mensalidade, sem venda adicional escondida.</p>
   </div>
 </section>
 
 <!-- ============ OFERTA ============ -->
 <section id="oferta" style="padding-top:8px">
   <div class="wrap">
-    <h2>Tudo nesta página vem num download só</h2>
-    <p class="sub">Sem mensalidade, sem venda adicional escondida. Pagamento único, acesso imediato.</p>
-    <div class="oferta-card">
-      <img src="assets/manual.webp" alt="Manual do Hóspede do Kit do Anfitrião 5 Estrelas" width="840" height="840" loading="lazy">
+    <div class="oferta-card rv rv-z">
+      <img src="assets/incluido.webp" alt="Tudo que vem no Kit do Anfitrião 5 Estrelas" width="840" height="840" loading="lazy">
       <div class="preco">
         <span class="de">De R$ 297</span>
         <div class="por">R$ 27</div>
@@ -379,28 +480,38 @@ footer p{max-width:560px;margin:0 auto 9px}
   </div>
 </section>
 
+<!-- ============ FECHAMENTO VISUAL ============ -->
+<section style="padding-top:8px">
+  <div class="wide">
+    <div class="pill-wrap rv"><span class="pill">▤ Por que este kit</span></div>
+    <h2 class="rv">Por que anfitriões escolhem este kit</h2>
+    <p class="sub rv">Um download só cobre tudo: da primeira impressão do hóspede ao relatório de lucro do fim do mês.</p>
+    <div class="foto-grande rv rv-z" style="margin-top:38px"><img src="assets/fechamento.webp" alt="Kit completo sobre a mesa: manual do hóspede, placa de boas-vindas, checklist, celular com guia e cartões" width="1200" height="800" loading="lazy"></div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
 <section class="faq" style="padding-top:8px">
   <div class="wrap">
-    <h2>Perguntas Frequentes</h2>
-    <p class="sub" style="margin-bottom:30px">Tudo que você precisa saber antes de comprar.</p>
-    <details><summary>Preciso pagar o Canva?</summary><p>Não. Todos os templates funcionam no Canva grátis, no celular ou no computador. Você só precisa de uma conta gratuita.</p></details>
-    <details><summary>Não sei nada de design. Consigo usar?</summary><p>Sim. Os templates já vêm desenhados: você só troca o nome da casa, as fotos, as cores e os textos. Se sabe clicar e digitar, sabe usar.</p></details>
-    <details><summary>Serve para quem tem só 1 imóvel?</summary><p>Serve — e é justamente para você. O kit foi feito para o anfitrião que quer parecer profissional sem contratar designer. Se tiver mais imóveis, usa o mesmo kit em todos, sem pagar de novo.</p></details>
-    <details><summary>Como recebo o material?</summary><p>Na hora. Assim que o pagamento confirma (o Pix aprova em segundos), você recebe o acesso com os links de todos os templates e o passo a passo para abrir no Canva.</p></details>
-    <details><summary>Funciona só para Airbnb?</summary><p>Não. O material serve para qualquer hospedagem de temporada: Airbnb, Booking.com, Vrbo, Expedia e reserva direta pelo WhatsApp e Instagram.</p></details>
-    <details><summary>E se eu não gostar?</summary><p>Você tem 15 dias de garantia. Se o kit não for para você, peça o reembolso dentro do prazo e devolvemos o valor integral.</p></details>
+    <h2 class="rv">Perguntas Frequentes</h2>
+    <p class="sub rv" style="margin-bottom:30px">Tudo que você precisa saber antes de comprar.</p>
+    <details class="rv"><summary>Preciso pagar o Canva?</summary><div class="resp"><div><p>Não. Todos os templates funcionam no Canva grátis, no celular ou no computador. Você só precisa de uma conta gratuita.</p></div></div></details>
+    <details class="rv"><summary>Não sei nada de design. Consigo usar?</summary><div class="resp"><div><p>Sim. Os templates já vêm desenhados: você só troca o nome da casa, as fotos, as cores e os textos. Se sabe clicar e digitar, sabe usar.</p></div></div></details>
+    <details class="rv"><summary>Serve para quem tem só 1 imóvel?</summary><div class="resp"><div><p>Serve — e é justamente para você. O kit foi feito para o anfitrião que quer parecer profissional sem contratar designer. Se tiver mais imóveis, usa o mesmo kit em todos, sem pagar de novo.</p></div></div></details>
+    <details class="rv"><summary>Como recebo o material?</summary><div class="resp"><div><p>Na hora. Assim que o pagamento confirma (o Pix aprova em segundos), você recebe o acesso com os links de todos os templates e o passo a passo para abrir no Canva.</p></div></div></details>
+    <details class="rv"><summary>Funciona só para Airbnb?</summary><div class="resp"><div><p>Não. O material serve para qualquer hospedagem de temporada: Airbnb, Booking.com, Vrbo, Expedia e reserva direta pelo WhatsApp e Instagram.</p></div></div></details>
+    <details class="rv"><summary>E se eu não gostar?</summary><div class="resp"><div><p>Você tem 15 dias de garantia. Se o kit não for para você, peça o reembolso dentro do prazo e devolvemos o valor integral.</p></div></div></details>
   </div>
 </section>
 
 <!-- ============ FECHAMENTO ============ -->
 <section style="padding-top:8px;text-align:center">
   <div class="wrap">
-    <div class="stars" aria-hidden="true" style="margin-bottom:16px">★★★★★</div>
-    <h2>Sua próxima avaliação pode ser 5 estrelas</h2>
-    <p class="sub" style="margin-bottom:28px">Monte o material da sua hospedagem ainda hoje: manual, placas, checklists e mensagens prontas, por menos do que uma diária de faxina.</p>
+    <div class="stars rv" aria-hidden="true" style="margin-bottom:16px"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+    <h2 class="rv">Sua próxima avaliação pode ser 5 estrelas</h2>
+    <p class="sub rv" style="margin-bottom:28px">Monte o material da sua hospedagem ainda hoje: manual, placas, checklists e mensagens prontas, por menos do que uma diária de faxina.</p>
     <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
-    <a class="btn" href="#oferta" style="max-width:520px;margin:0 auto">Baixar o Kit Completo por R$ 27</a>
+    <a class="btn rv" href="#oferta" style="max-width:540px;margin:0 auto">Baixar o Kit Completo por R$ 27</a>
     <p class="micro">Download imediato • Garantia de 15 dias</p>
   </div>
 </section>
@@ -413,11 +524,36 @@ footer p{max-width:560px;margin:0 auto 9px}
   </div>
 </footer>
 
-<div class="barra">
+<div class="barra" id="barra">
   <div class="valor"><s>R$ 297</s> R$ 27 só</div>
   <!-- TROCAR ESTE LINK pelo checkout Wiapy quando for criado -->
   <a class="btn" href="#oferta">⬇ Quero Acesso</a>
 </div>
 
+<script>
+(function(){
+  // duplica a faixa do carrossel para o loop infinito sem salto
+  var faixa=document.getElementById('faixa');
+  if(faixa){faixa.innerHTML+=faixa.innerHTML;}
+  // entrada suave ao rolar
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el);});
+  }else{
+    els.forEach(function(el){el.classList.add('in');});
+  }
+  // barra fixa entra depois da primeira dobra
+  var barra=document.getElementById('barra');
+  function onScroll(){
+    if(window.scrollY>520){barra.classList.add('mostra');}
+    else{barra.classList.remove('mostra');}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script>
 </body>
 </html>
